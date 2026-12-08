@@ -2731,3 +2731,29 @@ textarea:focus {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---- Zdjęcia w artykułach ---- */
+.post-figure {
+  margin: 30px auto;
+  text-align: center;
+}
+
+.post-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
+.post-figure-tall {
+  max-width: 620px;
+}
+
+.post-figure-small {
+  max-width: 480px;
+}
+
+.post-figure figcaption {
+  margin-top: 8px;
+  color: var(--color-muted);
+  font-size: 14px;
+}
