@@ -9,6 +9,8 @@ if (navToggle && siteNav) {
   });
 }
 
+// adres liczony od położenia skryptu: działa w podfolderze i z podstron bloga
+const privacyUrl = new URL("../polityka-prywatnosci.html", document.currentScript.src).href;
 const consentKey = "amperspektywyConsentV1";
 
 const readConsent = () => {
@@ -43,7 +45,7 @@ const createCookieBanner = () => {
       <p>Strona korzysta z niezbędnych mechanizmów działania oraz z osadzonej mapy Google na stronie kontaktu. Szczegóły znajdziesz w polityce prywatności.</p>
     </div>
     <div class="cookie-actions">
-      <a class="button button-secondary" href="/polityka-prywatnosci.html">Polityka prywatności</a>
+      <a class="button button-secondary" href="${privacyUrl}">Polityka prywatności</a>
       <button class="button button-primary" type="button" data-cookie-accept>Rozumiem</button>
     </div>
   `;
