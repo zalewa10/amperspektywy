@@ -17,8 +17,9 @@
 - [Strona główna](https://amperspektywy.com/): Najważniejsze informacje o Centrum Psychoterapii AM Perspektywy, zakres pomocy, zespół, gabinety i kontakt.
 - [O nas](https://amperspektywy.com/o-nas.html): Misja centrum, sposób pracy, wartości, bezpieczeństwo, poufność, standardy etyczne i informacje o gabinetach.
 - [Oferta](https://amperspektywy.com/oferta.html): Konsultacja psychologiczna, psychoterapia indywidualna, psychoterapia par, psychoterapia młodzieży od 16. roku życia, psychoterapia online i terapia Brainspotting.
-- [Zespół](https://amperspektywy.com/zespol.html): Informacje o terapeutach: mgr Annie Malinowskiej, mgr Katarzynie Wasińskiej i mgr Mikołaju Gadomskim-Musiole, ich wykształceniu, podejściach terapeutycznych i obszarach pracy.
-- [Cennik](https://amperspektywy.com/cennik.html): Aktualne ceny sesji psychoterapii i terapii Brainspotting.
+- [Zespół](https://amperspektywy.com/zespol.html): Informacje o terapeutach: mgr Annie Malinowskiej, mgr Katarzynie Wasińskiej, mgr Mikołaju Gadomskim-Musiole i mgr Sonji, ich wykształceniu, podejściach terapeutycznych i obszarach pracy.
+- [Cennik](https://amperspektywy.com/cennik.html): Cennik sesji mgr Anny Malinowskiej oraz informacje, jak umówić wizytę i poznać ceny pozostałych specjalistów.
+- [Blog](https://amperspektywy.com/blog/): Artykuły o zdrowiu psychicznym, relacjach, rozwoju i psychoterapii.
 - [FAQ](https://amperspektywy.com/faq.html): Odpowiedzi na pytania o psychoterapię, psychologa, pierwszą wizytę, częstotliwość i długość spotkań, poufność oraz pomoc w trudnościach emocjonalnych i relacyjnych.
 - [Kontakt i umówienie wizyty](https://amperspektywy.com/kontakt.html): Dane kontaktowe, formularz, mapa, możliwość rezerwacji przez ZnanyLekarz oraz profile społecznościowe.
 
@@ -50,7 +51,7 @@ Metoda terapii neurodoświadczeniowej wykorzystywana między innymi w pracy z tr
 
 ## Cennik
 
-Wszystkie standardowe sesje trwają 50 minut:
+Poniższe ceny dotyczą sesji u mgr Anny Malinowskiej (50 minut). Pozostali specjaliści ustalają ceny sami – można je poznać na platformie rezerwacji lub kontaktując się z centrum.
 
 - Psychoterapia indywidualna dla dorosłych: 210 zł
 - Psychoterapia indywidualna online: 210 zł
@@ -65,10 +66,20 @@ Wszystkie standardowe sesje trwają 50 minut:
 - **mgr Anna Malinowska** — psychoterapeutka. Pracuje w nurcie integracyjnym, wykorzystuje między innymi Psychoterapię Pozytywną, Analizę Transakcyjną i Brainspotting. Pracuje z osobami dorosłymi, młodzieżą powyżej 16. roku życia i parami.
 - **mgr Katarzyna Wasińska** — psycholog, psychoterapeutka w trakcie szkolenia w nurcie poznawczo-behawioralnym (CBT). Wspiera osoby doświadczające stresu, przeciążenia, zmian, trudności w relacjach i potrzeby większej równowagi.
 - **mgr Mikołaj Gadomski-Musioł** — członek zespołu psychoterapeutów i psychologów AM Perspektywy. Szczegółowe informacje o jego wykształceniu i obszarach pracy znajdują się na stronie zespołu.
+- **mgr Sonja** — psycholog, seksuolog, psychoterapeutka w trakcie szkolenia Gestalt. Pracuje z osobami dorosłymi: nastrój, lęk, seksuologia, relacje, diagnostyka ADHD i spektrum autyzmu.
 
 ## Kontakt
 
 Centrum Psychoterapii AM Perspektywy mieści się przy ul. Piekary 25/2, 61-823 Poznań. Kontakt telefoniczny: +48 451 550 215. Adres e-mail: amperspektywy@gmail.com. Rezerwacja wizyty jest dostępna również przez profil [ZnanyLekarz](https://www.znanylekarz.pl/anna-malinowska-10/psychoterapeuta/poznan).
+
+## Artykuły na blogu
+
+- [Depresja pod lupą nauki: czym jest, co dzieje się w mózgu i jak z nią wygrać?](https://amperspektywy.com/blog/depresja-czym-jest-i-jak-z-nia-wygrac.html): Czym jest depresja, po czym ją rozpoznać, co dzieje się w mózgu i jakie metody leczenia mają potwierdzenie w badaniach. Gdzie szukać pomocy.
+- [Kiedy miłość potrzebuje wsparcia? Najczęstsze kryzysy w związkach i jak je wspólnie pokonać](https://amperspektywy.com/blog/kryzys-w-zwiazku-kiedy-warto-szukac-pomocy.html): Problemy z komunikacją, utrata bliskości, kłótnie o obowiązki. Najczęstsze kryzysy w związku, sposoby na nie i moment, w którym warto iść na terapię par.
+- [Jak wyjść z cienia samotności?](https://amperspektywy.com/blog/samotnosc-jak-wyjsc-z-cienia.html): Tysiące znajomych w sieci, a w realu pustka? Skąd bierze się samotność, dlaczego boli i jakie małe kroki pomagają odbudować więzi z ludźmi.
+- [Rezyliencja jako sposób na lepsze życie](https://amperspektywy.com/blog/rezyliencja-jak-budowac-odpornosc-psychiczna.html): Rezyliencja to zdolność radzenia sobie ze stresem i niepowodzeniami. Dlaczego warto ją wzmacniać i jakie codzienne ćwiczenia w tym pomagają.
+- [Rozwój osobisty: klucz do sukcesu i satysfakcji?](https://amperspektywy.com/blog/rozwoj-osobisty-od-czego-zaczac.html): Czym jest rozwój osobisty, jakie daje korzyści, na jakie pułapki uważać i jak zrobić pierwszy krok w swoim tempie.
+- [Psychoterapia niskopłatna jako profesjonalna pomoc psychologiczna](https://amperspektywy.com/blog/psychoterapia-niskoplatna.html): Czym jest psychoterapia niskopłatna, dla kogo jest, czy dorównuje standardowej i na co zwrócić uwagę. Terapia niskopłatna w Poznaniu.
 
 ## Dokumenty
 

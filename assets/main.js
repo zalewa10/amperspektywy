@@ -43,7 +43,7 @@ const createCookieBanner = () => {
       <p>Strona korzysta z niezbędnych mechanizmów działania oraz z osadzonej mapy Google na stronie kontaktu. Szczegóły znajdziesz w polityce prywatności.</p>
     </div>
     <div class="cookie-actions">
-      <a class="button button-secondary" href="polityka-prywatnosci.html">Polityka prywatności</a>
+      <a class="button button-secondary" href="/polityka-prywatnosci.html">Polityka prywatności</a>
       <button class="button button-primary" type="button" data-cookie-accept>Rozumiem</button>
     </div>
   `;
@@ -183,3 +183,62 @@ const openAccordionFromHash = () => {
 
 openAccordionFromHash();
 window.addEventListener("hashchange", openAccordionFromHash);
+
+const specialists = document.querySelector("[data-specialists]");
+
+if (specialists) {
+  const tabList = specialists.querySelector(".specialist-tabs");
+  const tabs = Array.from(tabList.querySelectorAll("[data-specialist]"));
+  const panels = Array.from(specialists.querySelectorAll("[data-specialist-panel]"));
+
+  tabList.setAttribute("role", "tablist");
+  tabs.forEach((tab) => {
+    tab.setAttribute("role", "tab");
+    tab.setAttribute("aria-controls", tab.dataset.specialist);
+  });
+  panels.forEach((panel) => {
+    panel.setAttribute("role", "tabpanel");
+    panel.setAttribute("aria-labelledby", `tab-${panel.id}`);
+  });
+
+  const select = (id) => {
+    tabs.forEach((tab) => {
+      const active = tab.dataset.specialist === id;
+      tab.setAttribute("aria-selected", String(active));
+      tab.tabIndex = active ? 0 : -1;
+    });
+    panels.forEach((panel) => {
+      panel.hidden = panel.id !== id;
+    });
+  };
+
+  const fromHash = () => {
+    const id = location.hash.slice(1);
+    return tabs.some((tab) => tab.dataset.specialist === id) ? id : tabs[0].dataset.specialist;
+  };
+
+  const activate = (tab) => {
+    select(tab.dataset.specialist);
+    history.replaceState(null, "", `#${tab.dataset.specialist}`);
+  };
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", (event) => {
+      event.preventDefault();
+      activate(tab);
+    });
+    tab.addEventListener("keydown", (event) => {
+      const moves = { ArrowRight: index + 1, ArrowLeft: index - 1, Home: 0, End: tabs.length - 1 };
+      let next = moves[event.key];
+      if (event.key === " ") next = index;
+      if (next === undefined) return;
+      event.preventDefault();
+      const target = tabs[(next + tabs.length) % tabs.length];
+      activate(target);
+      target.focus();
+    });
+  });
+
+  select(fromHash());
+  window.addEventListener("hashchange", () => select(fromHash()));
+}
