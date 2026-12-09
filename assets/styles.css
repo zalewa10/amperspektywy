@@ -2114,7 +2114,21 @@ textarea:focus {
 }
 
 .team-member {
-  scroll-margin-top: 90px;
+  scroll-margin-top: 230px;
+}
+
+.team-tabs-section {
+  padding: 36px 0 0;
+}
+
+.team-tabs-section .specialist-tabs {
+  margin-bottom: 0;
+}
+
+@media (max-width: 980px) {
+  .team-member {
+    scroll-margin-top: 410px;
+  }
 }
 
 .team-member .portrait-card {
